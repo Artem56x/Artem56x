@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=blur&color=0:050B18,20:0A84FF,45:5E5CE6,70:8B5CF6,100:BF5AF2&height=300&section=header&text=ARTEM&fontSize=86&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20STUDENT%20%7C%20BUILDER&descAlignY=62&descSize=16" width="100%" alt="Artem — Software Developer">
 
@@ -231,6 +231,32 @@ Contributed to the **frontend development** as part of a team during Codemasters
 <br><br>
 
 <img src="https://streak-stats.demolab.com?user=Artem56x&hide_border=true&background=0D1117&stroke=1F2937&ring=8FA8FF&fire=BF5AF2&currStreakLabel=FFFFFF&sideLabels=8B95A7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280" width="75%" alt="GitHub contribution streak">
+
+</div>
+
+<br>
+
+## ◈ Contribution City
+
+<div align="center">
+
+<img src="./assets/contribution-city.svg" width="100%" alt="Contribution City — the last year of GitHub activity visualized as an isometric skyline">
+
+<sub>Each building represents one day of contributions.</sub>
+
+</div>
+
+<br>
+
+## ⌁ Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Artem56x&bg_color=0D1117&color=8FA8FF&line=8B5CF6&point=BF5AF2&hide_border=true&area=true&area_color=5E5CE6" width="100%" alt="Recent GitHub contribution activity">
+
+<br><br>
+
+<img src="./assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake">
 
 </div>
 

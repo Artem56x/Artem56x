@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" role="img" aria-label="Contribution snake awaiting initial generation">
+  <rect x="1" y="1" width="998" height="138" rx="16" fill="#0D1117" stroke="#293453"/>
+  <text x="500" y="64" font-family="monospace" font-size="20" fill="#A5B4FC" text-anchor="middle">CONTRIBUTION SNAKE</text>
+  <text x="500" y="96" font-family="monospace" font-size="14" fill="#8B95A7" text-anchor="middle">Awaiting first workflow run</text>
+</svg>

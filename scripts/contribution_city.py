@@ -39,7 +39,7 @@ def render(login, calendar=None, demo=False):
     label(38,465,'DEMO DATA / NOT ACCOUNT STATISTICS' if demo else 'Each building is one day.',11,'#8B95A7')
     items.append('</g>')
     if not calendar:
-        items.append('<text x="650" y="245" text-anchor="middle" fill="#A5B4FC" font-family="monospace" font-size="15">Run Contribution City in Actions</text>')
+        items.append('<text x="650" y="245" text-anchor="middle" fill="#A5B4FC" font-family="monospace" font-size="15">Run Update profile widgets in Actions</text>')
     for c,r,n,date in sorted(tiles,key=lambda t:t[0]*4+t[1]*5):
         x=390+c*10.0-r*8.0; y=150+c*4.1+r*5.3
         h=2 if n==0 else 8+108*math.log1p(n)/math.log1p(peak)
