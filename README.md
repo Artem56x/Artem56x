@@ -1,80 +1,43 @@
 <div align="center">
-  <img src="./assets/profile-cover.svg" width="100%" alt="Artem Dudnik — Software development student. Backend engineering, databases and web development.">
+
+<img src="./assets/developer-terminal.svg" width="100%" alt="Artem Dudnik — software development student, current project and technology stack">
+
+<br>
+
+<img src="./assets/developer-room.svg" width="100%" alt="Animated nighttime pixel-art developer workspace">
+
+<br>
+
+<a href="https://github.com/Artem56x?tab=repositories"><img src="./assets/repository-galaxy.svg" width="100%" alt="Repository Galaxy — real public repositories and stars"></a>
+
 </div>
-
-## About
-
-I'm a software development student from Kazakhstan. I focus on backend engineering with **C# and ASP.NET Core**, relational databases, and building applications that are understandable, reliable, and maintainable.
-
-**Currently building:** ScheduleSystem 2.0 — my diploma project, focused on academic scheduling and application architecture.
-
-<details>
-<summary><strong>Developer workspace</strong> — terminal and pixel room</summary>
-
-<br>
-
-<img src="./assets/developer-terminal.svg" width="100%" alt="Developer terminal with current project and technology stack">
-
-<br>
-
-<img src="./assets/developer-room.svg" width="100%" alt="Animated pixel-art developer room">
-
-</details>
 
 ## Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<a href="https://github.com/Artem56x/ScheduleSystem">
-  <img src="https://raw.githubusercontent.com/Artem56x/ScheduleSystem/main/docs/screenshots/generator.png.png" width="100%" alt="ScheduleSystem — automatic schedule generator">
-</a>
+<a href="https://github.com/Artem56x/ScheduleSystem"><img src="./assets/project-schedule.svg" width="49%" alt="ScheduleSystem — academic timetable and automatic generation, C sharp, ASP.NET Core and PostgreSQL"></a>
+<a href="https://github.com/Artem56x/oop-practice-cinema"><img src="./assets/project-cinema.svg" width="49%" alt="Cinema 2.0 — Glass and Desk movie catalog, Delphi, WebView2 and Microsoft Access"></a>
 
-<strong>ScheduleSystem</strong>
-
-<p>College timetable management, automatic generation, conflict detection and classroom recommendations.</p>
-
-<code>C#</code> <code>ASP.NET Core</code> <code>PostgreSQL</code>
-
-<p><a href="https://github.com/Artem56x/ScheduleSystem">Repository</a> · <a href="https://github.com/Artem56x/ScheduleSystem/tree/main/docs/screenshots">Screenshots</a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Artem56x/oop-practice-cinema">
-  <img src="https://raw.githubusercontent.com/Artem56x/oop-practice-cinema/design/glass/docs/showcase/glass-home.webp" width="100%" alt="Cinema 2.0 — Glass Edition interface">
-</a>
-
-<strong>Cinema 2.0</strong>
-
-<p>Desktop movie catalog with two interfaces, trailers, analytics, data editing and report exports.</p>
-
-<code>Delphi</code> <code>WebView2</code> <code>MS Access</code>
-
-<p><a href="https://github.com/Artem56x/oop-practice-cinema">Repository</a> · <a href="https://github.com/Artem56x/oop-practice-cinema/releases">Releases</a></p>
-
-</td>
-</tr>
-</table>
-
-**SAQ QURYLYS** — construction monitoring and data visualization. I worked on the frontend, responsive layouts and the signals dashboard with a team at Codemasters Hackathon 8.0. [Repository](https://github.com/temirkhanerbolatovich-coder/saq-qurylys)
-
-## Tech stack
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,html,css,js,ts,py,git,github&perline=10" alt="C#, .NET, PostgreSQL, HTML, CSS, JavaScript, TypeScript, Python, Git and GitHub">
 </div>
 
-| Focus | Technologies and practices |
-| :--- | :--- |
-| Backend &amp; databases | C#, ASP.NET Core MVC, EF Core, PostgreSQL, SQL |
-| Web development | HTML, CSS, JavaScript, TypeScript fundamentals |
-| Engineering | Architecture, API fundamentals, validation, Git, debugging and testing |
+**[SAQ QURYLYS](https://github.com/temirkhanerbolatovich-coder/saq-qurylys)** — a construction monitoring and data visualization hackathon project. My contribution: frontend development, signals dashboard, KPI presentation and responsive layouts.
 
-## GitHub activity
+## Contribution landscape
 
-<img src="./assets/contribution-city.svg" width="100%" alt="Contribution City — GitHub contributions over the last year">
+<div align="center">
+
+<img src="./assets/contribution-garden.svg" width="100%" alt="Contribution Garden — animated pixel-art plants representing the recent 84 days of GitHub activity">
+
+<br>
+
+<img src="./assets/contribution-city.svg" width="100%" alt="Contribution City — daily contributions from the last year visualized as an isometric city">
+
+<br>
+
+<img src="./assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake">
+
+</div>
 
 <details>
 <summary><strong>Statistics, languages and activity charts</strong></summary>
@@ -95,26 +58,20 @@ I'm a software development student from Kazakhstan. I focus on backend engineeri
 </details>
 
 <details>
-<summary><strong>Repository Galaxy</strong> — public repositories and stars</summary>
+<summary><strong>About &amp; technical skills</strong></summary>
 
 <br>
 
-<a href="https://github.com/Artem56x?tab=repositories">
-  <img src="./assets/repository-galaxy.svg" width="100%" alt="Repository Galaxy — public repositories and GitHub stars">
-</a>
+I'm a software development student from Kazakhstan, focused on backend systems, relational databases, and useful web applications. My current diploma project is **ScheduleSystem 2.0**, an academic scheduling system.
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,html,css,js,ts,py,git,github&perline=10" alt="C sharp, .NET, PostgreSQL, HTML, CSS, JavaScript, TypeScript, Python, Git and GitHub">
+
+- **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, APIs and validation
+- **Data:** PostgreSQL, SQL and relational database design
+- **Web:** HTML, CSS, JavaScript and TypeScript fundamentals
+- **Engineering:** architecture, Git, testing and debugging
 
 </details>
-
-<details>
-<summary><strong>Contribution Snake</strong> — animated contribution calendar</summary>
-
-<br>
-
-<img src="./assets/contribution-snake.svg" width="100%" alt="Animated GitHub contribution snake">
-
-</details>
-
----
 
 <p align="center">
   <a href="https://github.com/Artem56x?tab=repositories">Explore all repositories</a>

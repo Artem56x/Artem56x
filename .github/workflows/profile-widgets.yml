@@ -5,6 +5,7 @@ on:
       - '.github/workflows/profile-widgets.yml'
       - 'scripts/contribution_city.py'
       - 'scripts/repository_galaxy.py'
+      - 'scripts/contribution_garden.py'
   schedule:
     - cron: '41 2 * * *'
   workflow_dispatch:
@@ -27,6 +28,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
         run: python3 scripts/contribution_city.py --login "$PROFILE_LOGIN"
+      - name: Grow contribution garden
+        continue-on-error: true
+        run: python3 scripts/contribution_garden.py
       - name: Generate animated snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -44,7 +48,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/contribution-city.svg assets/contribution-snake.svg assets/repository-galaxy.svg
+          git add assets/contribution-city.svg assets/contribution-snake.svg assets/repository-galaxy.svg assets/contribution-garden.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update profile widgets'
           git pull --rebase
