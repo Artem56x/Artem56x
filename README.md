@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="./assets/contribution-garden.svg" width="100%" alt="Contribution Garden — animated pixel-art plants representing the recent 84 days of GitHub activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Artem56x&amp;bg_color=0D1117&amp;color=8FA8FF&amp;line=8B5CF6&amp;point=BF5AF2&amp;hide_border=true&amp;area=true&amp;area_color=5E5CE6&amp;custom_title=Contribution%20Activity" width="100%" alt="Recent GitHub contribution activity">
 
 <br>
 
@@ -49,8 +49,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artem56x&amp;layout=donut&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FFFFFF&amp;text_color=8B95A7&amp;langs_count=8" width="48%" alt="Most-used programming languages">
   <br><br>
   <img src="https://streak-stats.demolab.com?user=Artem56x&amp;hide_border=true&amp;background=0D1117&amp;stroke=1F2937&amp;ring=8FA8FF&amp;fire=BF5AF2&amp;currStreakLabel=FFFFFF&amp;sideLabels=8B95A7&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=6B7280" width="85%" alt="Contribution streak">
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Artem56x&amp;bg_color=0D1117&amp;color=8FA8FF&amp;line=8B5CF6&amp;point=BF5AF2&amp;hide_border=true&amp;area=true&amp;area_color=5E5CE6&amp;custom_title=Contribution%20Activity" width="100%" alt="Recent GitHub contribution activity">
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=Artem56x&amp;style=flat-square&amp;color=8FA8FF&amp;label=PROFILE+VIEWS" alt="Profile views">
 </div>
