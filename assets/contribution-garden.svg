@@ -214,28 +214,28 @@
 <rect x="214" y="37" width="2" height="2" fill="#f2dbff"/>
 </g>
 </g>
-<g><title>2026-12-25 to 2026-12-31: 16 contributions</title>
+<g><title>2026-12-25 to 2026-12-31: 18 contributions</title>
 <rect x="229" y="73" width="12" height="2" fill="#8a79a8"/>
 <path d="M230 75h10l-1.5 5h-7z" fill="#625478"/>
 <rect x="231" y="75" width="8" height="1" fill="#9c84b5"/>
 <rect x="232" y="72" width="6" height="1" fill="#3d344e"/>
-<rect x="234" y="43" width="2" height="29" fill="#8b95d9"/>
+<rect x="234" y="42" width="2" height="30" fill="#8b95d9"/>
 <rect x="236" y="64" width="4" height="2" fill="#8b95d9"/>
 <rect x="239" y="62" width="3" height="2" fill="#5e90ae"/>
 <rect x="231" y="57" width="4" height="2" fill="#8b95d9"/>
 <rect x="229" y="55" width="3" height="2" fill="#5e90ae"/>
 <rect x="236" y="50" width="4" height="2" fill="#8b95d9"/>
 <rect x="239" y="48" width="3" height="2" fill="#5e90ae"/>
-<g><rect x="230" y="36" width="10" height="10" rx="2" fill="#9badf8" opacity=".10"><animate attributeName="opacity" values=".07;.2;.07" dur="6s" repeatCount="indefinite"/></rect>
-<rect x="233" y="37" width="4" height="8" fill="#9badf8"/>
-<rect x="231" y="39" width="8" height="4" fill="#9badf8"/>
-<rect x="234" y="40" width="2" height="2" fill="#f2dbff"/>
+<g><rect x="230" y="35" width="10" height="10" rx="2" fill="#9badf8" opacity=".10"><animate attributeName="opacity" values=".07;.2;.07" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="233" y="36" width="4" height="8" fill="#9badf8"/>
+<rect x="231" y="38" width="8" height="4" fill="#9badf8"/>
+<rect x="234" y="39" width="2" height="2" fill="#f2dbff"/>
 </g>
 </g>
 </g><rect x="0" y="0" width="250" height="20" fill="#11172b" opacity=".92"/>
 <text x="8" y="8" fill="#c4b5fd" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="4" font-weight="bold" text-anchor="start">CONTRIBUTION GARDEN</text>
 <text x="8" y="14" fill="#a6b2d1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.1" font-weight="normal" text-anchor="start">09 Oct — 31 Dec 2026</text>
-<text x="242" y="8" fill="#ede9ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="4" font-weight="bold" text-anchor="end">80 contributions</text>
+<text x="242" y="8" fill="#ede9ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="4" font-weight="bold" text-anchor="end">82 contributions</text>
 <text x="242" y="14" fill="#a6b2d1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.1" font-weight="normal" text-anchor="end">5/12 active weeks</text>
 <text x="15" y="88" fill="#d6cff8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="bold" text-anchor="middle">11</text>
 <text x="35" y="88" fill="#8590ac" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="normal" text-anchor="middle">0</text>
@@ -248,7 +248,7 @@
 <text x="175" y="88" fill="#d6cff8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="bold" text-anchor="middle">1</text>
 <text x="195" y="88" fill="#8590ac" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="normal" text-anchor="middle">0</text>
 <text x="215" y="88" fill="#d6cff8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="bold" text-anchor="middle">25</text>
-<text x="235" y="88" fill="#d6cff8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="bold" text-anchor="middle">16</text>
+<text x="235" y="88" fill="#d6cff8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="3.2" font-weight="bold" text-anchor="middle">18</text>
 <text x="8" y="96" fill="#a6b2d1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="2.8" font-weight="normal" text-anchor="start">Each planter = 7 days  ·  Height reflects contributions</text>
 <text x="242" y="96" fill="#a6b2d1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="2.8" font-weight="normal" text-anchor="end">84-DAY VIEW</text>
 </g><rect x=".4" y=".4" width="249.2" height="99.2" rx="4" fill="none" stroke="#58628e" stroke-width=".4"/></svg>
