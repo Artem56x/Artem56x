@@ -4,6 +4,7 @@ on:
     paths:
       - '.github/workflows/profile-widgets.yml'
       - 'scripts/contribution_city.py'
+      - 'scripts/repository_galaxy.py'
   schedule:
     - cron: '41 2 * * *'
   workflow_dispatch:
@@ -33,11 +34,17 @@ jobs:
           outputs: assets/contribution-snake.svg?palette=github-dark&color_snake=%23BF5AF2&color_dots=%23161B22,%23212E57,%233E4CA0,%236D71E8,%23A5B4FC
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate repository galaxy
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/repository_galaxy.py --login "$PROFILE_LOGIN"
       - name: Save generated widgets
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/contribution-city.svg assets/contribution-snake.svg
+          git add assets/contribution-city.svg assets/contribution-snake.svg assets/repository-galaxy.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update profile widgets'
           git pull --rebase

@@ -34,6 +34,12 @@
 
 ## ✦ About Me
 
+<div align="center">
+
+<img src="./assets/developer-terminal.svg" width="100%" alt="Developer terminal: introduction, current focus and technology stack">
+
+</div>
+
 I'm a software development student interested in backend engineering, databases, application architecture, and building useful software.
 
 I enjoy understanding how systems work — from database structure and business logic to APIs, validation, and user interfaces.
@@ -127,6 +133,49 @@ Contributed to the **frontend development** as part of a team during Codemasters
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A84FF,50:5E5CE6,100:BF5AF2&height=2&section=header" width="50%" alt="Divider">
+
+</div>
+
+<br>
+
+## ◈ Project Showcase
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Artem56x/ScheduleSystem">
+<img src="https://raw.githubusercontent.com/Artem56x/ScheduleSystem/main/docs/screenshots/generator.png.png" width="100%" alt="Real ScheduleSystem automatic schedule generation interface">
+</a>
+
+**ScheduleSystem — Automatic scheduling**
+
+Constraint-based generation, timetable validation and classroom recommendations.
+
+`C#` `ASP.NET Core` `PostgreSQL`
+
+[Source code](https://github.com/Artem56x/ScheduleSystem) · [Screenshots](https://github.com/Artem56x/ScheduleSystem/tree/main/docs/screenshots)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Artem56x/oop-practice-cinema">
+<img src="https://raw.githubusercontent.com/Artem56x/oop-practice-cinema/design/glass/docs/showcase/glass-home.webp" width="100%" alt="Real Cinema 2.0 Glass Edition home screen">
+</a>
+
+**Cinema 2.0 — Glass &amp; Desk**
+
+Movie catalog, trailer browsing, analytics and desktop data management.
+
+`Delphi 12` `WebView2` `MS Access`
+
+[Source code](https://github.com/Artem56x/oop-practice-cinema) · [Releases](https://github.com/Artem56x/oop-practice-cinema/releases)
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -231,6 +280,28 @@ Contributed to the **frontend development** as part of a team during Codemasters
 <br><br>
 
 <img src="https://streak-stats.demolab.com?user=Artem56x&hide_border=true&background=0D1117&stroke=1F2937&ring=8FA8FF&fire=BF5AF2&currStreakLabel=FFFFFF&sideLabels=8B95A7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280" width="75%" alt="GitHub contribution streak">
+
+</div>
+
+<br>
+
+## ◇ Developer Room
+
+<div align="center">
+
+<img src="./assets/developer-room.svg" width="100%" alt="Animated pixel art of a developer's late-night workspace">
+
+</div>
+
+<br>
+
+## ◈ Repository Galaxy
+
+<div align="center">
+
+<a href="https://github.com/Artem56x?tab=repositories"><img src="./assets/repository-galaxy.svg" width="100%" alt="Galaxy of public repositories and their stars"></a>
+
+<sub>Nodes represent public, non-fork repositories; brighter and larger nodes represent more stars. Updated daily.</sub>
 
 </div>
 
