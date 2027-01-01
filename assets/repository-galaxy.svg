@@ -200,46 +200,32 @@
 <text x="305" y="258" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E3DFFF" font-weight="bold" text-anchor="middle">Artem56x</text>
 <rect x="638" y="22" width="340" height="400" rx="14" fill="#0E1528" fill-opacity=".9" stroke="#2F3D68"/>
 <text x="658" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="bold" text-anchor="start">PUBLIC REPOSITORIES</text>
-<text x="658" y="84" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" fill="#F4F5FF" font-weight="bold" text-anchor="start">5</text>
+<text x="658" y="84" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" fill="#F4F5FF" font-weight="bold" text-anchor="start">3</text>
 <text x="833" y="49" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="bold" text-anchor="start">TOTAL STARS</text>
 <text x="833" y="84" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" fill="#F4F5FF" font-weight="bold" text-anchor="start">0</text>
 <path d="M658 101H957" stroke="#2C3858"/>
 <text x="658" y="124" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#8FA8FF" font-weight="bold" text-anchor="start">TOP REPOSITORIES</text>
 <circle cx="664" cy="147" r="4" fill="#A5B4FC"/>
-<text x="675" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">Artem56x</text>
+<text x="675" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">oop-practice-cinema</text>
 <text x="955" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 164H957" stroke="#1F2C49"/>
 <circle cx="664" cy="181" r="4" fill="#BF5AF2"/>
-<text x="675" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">oop-practice-cinema</text>
+<text x="675" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">Artem56x</text>
 <text x="955" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 198H957" stroke="#1F2C49"/>
 <circle cx="664" cy="215" r="4" fill="#649FFF"/>
 <text x="675" y="219" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">ScheduleSystem</text>
 <text x="955" y="219" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 232H957" stroke="#1F2C49"/>
-<circle cx="664" cy="249" r="4" fill="#B4A2FF"/>
-<text x="675" y="253" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">ghh</text>
-<text x="955" y="253" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
-<path d="M658 266H957" stroke="#1F2C49"/>
-<circle cx="664" cy="283" r="4" fill="#7F82EE"/>
-<text x="675" y="287" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">Mika-26.01</text>
-<text x="955" y="287" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
-<path d="M658 300H957" stroke="#1F2C49"/>
-<text x="658" y="405" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#A8B3CB" font-weight="normal" text-anchor="start">5 of 5 repositories mapped</text>
-<g><title>Artem56x: 0 stars</title>
+<text x="658" y="405" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#A8B3CB" font-weight="normal" text-anchor="start">3 of 3 repositories mapped</text>
+<g><title>oop-practice-cinema: 0 stars</title>
 <circle cx="385.26" cy="235.93" r="7.70" fill="#A5B4FC" opacity=".13"/>
 <circle cx="385.26" cy="235.93" r="3.70" fill="#A5B4FC" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="384.46" cy="235.13" r="1" fill="#F6F0FF"/></g>
-<g><title>oop-practice-cinema: 0 stars</title>
+<g><title>Artem56x: 0 stars</title>
 <circle cx="382.08" cy="280.10" r="7.70" fill="#BF5AF2" opacity=".13"/>
 <circle cx="382.08" cy="280.10" r="3.70" fill="#BF5AF2" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="381.28" cy="279.30" r="1" fill="#F6F0FF"/></g>
 <g><title>ScheduleSystem: 0 stars</title>
 <circle cx="300.46" cy="336.19" r="7.70" fill="#649FFF" opacity=".13"/>
 <circle cx="300.46" cy="336.19" r="3.70" fill="#649FFF" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="299.66" cy="335.39" r="1" fill="#F6F0FF"/></g>
-<g><title>ghh: 0 stars</title>
-<circle cx="159.77" cy="371.88" r="7.70" fill="#B4A2FF" opacity=".13"/>
-<circle cx="159.77" cy="371.88" r="3.70" fill="#B4A2FF" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="158.97" cy="371.08" r="1" fill="#F6F0FF"/></g>
-<g><title>Mika-26.01: 0 stars</title>
-<circle cx="312.07" cy="274.50" r="7.70" fill="#7F82EE" opacity=".13"/>
-<circle cx="312.07" cy="274.50" r="3.70" fill="#7F82EE" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="311.27" cy="273.70" r="1" fill="#F6F0FF"/></g>
 <text x="34" y="415" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#8FA8FF" font-weight="normal" text-anchor="start">Nodes = repositories · Size / brightness = GitHub stars</text>
 </g></svg>
