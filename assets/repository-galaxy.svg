@@ -206,11 +206,11 @@
 <path d="M658 101H957" stroke="#2C3858"/>
 <text x="658" y="124" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#8FA8FF" font-weight="bold" text-anchor="start">TOP REPOSITORIES</text>
 <circle cx="664" cy="147" r="4" fill="#A5B4FC"/>
-<text x="675" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">oop-practice-cinema</text>
+<text x="675" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">Artem56x</text>
 <text x="955" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 164H957" stroke="#1F2C49"/>
 <circle cx="664" cy="181" r="4" fill="#BF5AF2"/>
-<text x="675" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">Artem56x</text>
+<text x="675" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#E6EBFF" font-weight="normal" text-anchor="start">oop-practice-cinema</text>
 <text x="955" y="185" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 198H957" stroke="#1F2C49"/>
 <circle cx="664" cy="215" r="4" fill="#649FFF"/>
@@ -218,10 +218,10 @@
 <text x="955" y="219" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#A5B4FC" font-weight="normal" text-anchor="end">0 ★</text>
 <path d="M658 232H957" stroke="#1F2C49"/>
 <text x="658" y="405" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#A8B3CB" font-weight="normal" text-anchor="start">3 of 3 repositories mapped</text>
-<g><title>oop-practice-cinema: 0 stars</title>
+<g><title>Artem56x: 0 stars</title>
 <circle cx="385.26" cy="235.93" r="7.70" fill="#A5B4FC" opacity=".13"/>
 <circle cx="385.26" cy="235.93" r="3.70" fill="#A5B4FC" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="384.46" cy="235.13" r="1" fill="#F6F0FF"/></g>
-<g><title>Artem56x: 0 stars</title>
+<g><title>oop-practice-cinema: 0 stars</title>
 <circle cx="382.08" cy="280.10" r="7.70" fill="#BF5AF2" opacity=".13"/>
 <circle cx="382.08" cy="280.10" r="3.70" fill="#BF5AF2" opacity="0.62" stroke="#E0DFFF" stroke-width=".5"/><circle cx="381.28" cy="279.30" r="1" fill="#F6F0FF"/></g>
 <g><title>ScheduleSystem: 0 stars</title>
